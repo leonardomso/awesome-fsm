@@ -22,6 +22,7 @@ Any comments or suggestions about nice quality content that should be in this re
 	- [Mealy Machines](#mealy-machine)
 	- [Moore Machines](#moore-machine)
 - [Statecharts](#statecharts)
+- Interactive Tools
 - [Libraries](#libraries)
 	 - [JavaScript](#javascript)
 	 - [Java](#java)
@@ -146,6 +147,10 @@ Statecharts also bring us a few extra features such as actions, entry and exit a
 - [Statecharts: A Visual Formalism for Complex Systems](http://www.inf.ed.ac.uk/teaching/courses/seoc/2005_2006/resources/statecharts.pdf)
 - [Statecharts](https://help.anylogic.com/index.jsp?topic=%2Fcom.anylogic.help%2Fhtml%2Fstatecharts%2FStatecharts.html)
 - [The Statecharts Perspective](http://homepage.cs.uiowa.edu/~fleck/181content/statecharts.pdf)
+
+## Interactive Tools
+
+- [AutomataLab](https://github.com/MOULAYID/AutomataLab) - Free web simulator for DFAs and NFAs: edit a transition table, see the state diagram update live, step through a word symbol by symbol, and convert an NFA to a DFA (subset construction). Live demo: https://moulayid.github.io/AutomataLab/
 
 ## Libraries
 
